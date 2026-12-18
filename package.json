@@ -1,12 +1,13 @@
 {
-  "name": "js-express",
-  "version": "1.0.0",
+  "name": "pixelbridge-wasmer",
+  "version": "1.1.0",
   "private": true,
   "type": "module",
-  "scripts": {
-    "start": "node server.js"
-  },
+  "engines": {"node": "24.x"},
+  "scripts": {"start": "node server/index.js", "dev": "node --watch server/index.js"},
   "dependencies": {
-    "express": "5.1.0"
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "express": "^4.21.2",
+    "pg": "^8.16.3"
   }
 }

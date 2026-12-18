@@ -1,0 +1,9 @@
+kind: wasmer.io/App.v0
+name: pixelbridge
+owner: successugochukwuchi-ux
+package: .
+
+# Provision a managed PostgreSQL database for durable OAuth and job state.
+capabilities:
+  database:
+    engine: postgres
